@@ -399,3 +399,30 @@
             श्री. समाधान दलाल (9922094097) • श्री. संजय बारी (9921844901) • श्री. भरतभाऊ बारी (9028505164) • श्री. विजय कोथळकार (9673133222) •
             श्री. संतोष अस्वार (9146295191) • श्री. रामदास अंबडकार (9881643557) • श्री. सुरेश अस्वार (9552571770) • डॉ. अतुल कोल्हे (9970456457) •
             सौ. कविताताई ढगे
+<script>
+    let currentSlide = 0;
+    const track = document.getElementById('testimonialTrack');
+    const dots = document.querySelectorAll('.testimonial-dot');
+    const totalSlides = dots.length;
+
+    function updateSlider() {
+      track.style.transform = `translateX(-${currentSlide * 100}%)`;
+      dots.forEach((dot, i) => {
+        dot.classList.toggle('bg-maroon', i === currentSlide);
+        dot.classList.toggle('bg-amber-300', i !== currentSlide);
+      });
+    }
+
+    function moveSlide(step) {
+      currentSlide = (currentSlide + step + totalSlides) % totalSlides;
+      updateSlider();
+    }
+
+    function goToSlide(index) {
+      currentSlide = index;
+      updateSlider();
+    }
+
+    // Auto-slide every 5 seconds
+    setInterval(() => moveSlide(1), 5000);
+  </script>
