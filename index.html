@@ -92,7 +92,67 @@
       </div>
     </div>
   </section>
+<!-- Testimonials Slider Section -->
+  <section id="testimonials" class="py-12 px-4 max-w-5xl mx-auto">
+    <div class="text-center mb-6">
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-maroon">समाजबांधवांचे अभिप्राय व अनुभव</h2>
+      <p class="text-sm sm:text-base text-gray-700 mt-1">मागील परिचय मेळाव्यांबद्दल कुटुंबांचे आणि मान्यवरांचे मत</p>
+    </div>
 
+    <div class="relative bg-white rounded-2xl shadow-lg border border-amber-300 overflow-hidden">
+      <!-- Slides Track -->
+      <div id="testimonialTrack" class="flex transition-transform duration-500 ease-in-out">
+
+        <!-- Slide 1 -->
+        <div class="w-full flex-shrink-0 p-8 sm:p-10 text-center">
+          <div class="text-amber-500 text-2xl mb-3">★★★★★</div>
+          <p class="text-gray-800 text-base sm:text-lg italic leading-relaxed max-w-2xl mx-auto">
+            "बारी समाज विकास ट्रस्टच्या मेळाव्यामुळे आम्हाला एकाच छताखाली अनेक सुयोग्य स्थळांची माहिती मिळाली. समितीचे नियोजन आणि आदरातिथ्य अत्यंत कौतुकास्पद आहे."
+          </p>
+          <p class="mt-4 font-bold text-maroon text-base">— श्री. राजेश व सौ. सुनिता बारी</p>
+          <p class="text-xs sm:text-sm text-gray-500">भोसरी, पिंपरी-चिंचवड</p>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="w-full flex-shrink-0 p-8 sm:p-10 text-center">
+          <div class="text-amber-500 text-2xl mb-3">★★★★★</div>
+          <p class="text-gray-800 text-base sm:text-lg italic leading-relaxed max-w-2xl mx-auto">
+            "मेळाव्याची स्मरणिका अतिशय माहितीपूर्ण आणि दर्जेदार असते. परगावाहून येणाऱ्या पालकांसाठी राहण्याची व भोजनाची उत्तम व्यवस्था केली जाते."
+          </p>
+          <p class="mt-4 font-bold text-maroon text-base">— श्री. संतोषराव अस्वार</p>
+          <p class="text-xs sm:text-sm text-gray-500">चिंचवड, पुणे</p>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="w-full flex-shrink-0 p-8 sm:p-10 text-center">
+          <div class="text-amber-500 text-2xl mb-3">★★★★★</div>
+          <p class="text-gray-800 text-base sm:text-lg italic leading-relaxed max-w-2xl mx-auto">
+            "मागील वर्षीच्या परिचय मेळाव्यातूनच आमच्या मुलाचे लग्न जुळले. संपूर्ण समाजाला एकत्र आणणारे हे एक अतिशय स्तुत्य कार्य आहे."
+          </p>
+          <p class="mt-4 font-bold text-maroon text-base">— सौ. कविताताई ढगे</p>
+          <p class="text-xs sm:text-sm text-gray-500">पिंपरी, पुणे</p>
+        </div>
+
+      </div>
+
+      <!-- Previous / Next Buttons -->
+      <button type="button" onclick="moveSlide(-1)" aria-label="मागील अभिप्राय"
+        class="absolute left-3 top-1/2 -translate-y-1/2 bg-amber-100 hover:bg-amber-200 text-maroon font-bold w-9 h-9 rounded-full shadow flex items-center justify-center">
+        ❮
+      </button>
+      <button type="button" onclick="moveSlide(1)" aria-label="पुढील अभिप्राय"
+        class="absolute right-3 top-1/2 -translate-y-1/2 bg-amber-100 hover:bg-amber-200 text-maroon font-bold w-9 h-9 rounded-full shadow flex items-center justify-center">
+        ❯
+      </button>
+
+      <!-- Indicator Dots -->
+      <div class="flex justify-center gap-2 pb-5">
+        <button type="button" onclick="goToSlide(0)" class="testimonial-dot w-3 h-3 rounded-full bg-maroon transition"></button>
+        <button type="button" onclick="goToSlide(1)" class="testimonial-dot w-3 h-3 rounded-full bg-amber-300 transition"></button>
+        <button type="button" onclick="goToSlide(2)" class="testimonial-dot w-3 h-3 rounded-full bg-amber-300 transition"></button>
+      </div>
+    </div>
+  </section>
   <!-- Payment & Bank Details -->
   <section id="payment" class="py-12 px-4 max-w-5xl mx-auto">
     <div class="bg-white rounded-2xl shadow-lg border border-amber-200 overflow-hidden">
