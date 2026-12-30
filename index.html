@@ -92,67 +92,118 @@
       </div>
     </div>
   </section>
-<!-- Testimonials Slider Section -->
-  <section id="testimonials" class="py-12 px-4 max-w-5xl mx-auto">
-    <div class="text-center mb-6">
-      <h2 class="text-2xl sm:text-3xl font-extrabold text-maroon">समाजबांधवांचे अभिप्राय व अनुभव</h2>
-      <p class="text-sm sm:text-base text-gray-700 mt-1">मागील परिचय मेळाव्यांबद्दल कुटुंबांचे आणि मान्यवरांचे मत</p>
+
+  <!-- Testimonials Slider (Self-Contained) -->
+  <section id="testimonials" aria-labelledby="testimonials-title" style="max-width: 960px; margin: 40px auto; padding: 0 16px;">
+    <div style="text-align: center; margin-bottom: 18px;">
+      <h2 id="testimonials-title" style="margin: 0; font-size: 26px; font-weight: 800; color: #7f1d1d;">
+        समाजबांधवांचे अभिप्राय व अनुभव
+      </h2>
+      <p style="margin: 6px 0 0; font-size: 14px; color: #4b5563;">
+        मागील परिचय मेळाव्यांबद्दल कुटुंबांचे आणि मान्यवरांचे मत
+      </p>
     </div>
 
-    <div class="relative bg-white rounded-2xl shadow-lg border border-amber-300 overflow-hidden">
-      <!-- Slides Track -->
-      <div id="testimonialTrack" class="flex transition-transform duration-500 ease-in-out">
+    <div style="background: #ffffff; border: 2px solid #f59e0b; border-radius: 16px; box-shadow: 0 8px 24px rgba(0,0,0,0.08);">
+      <div style="position: relative; overflow: hidden;">
+        <div id="bsSlides" style="display: flex; transition: transform 0.45s ease; width: 100%;">
+          <div class="bs-slide" style="flex: 0 0 100%; box-sizing: border-box; padding: 36px clamp(48px, 8vw, 56px); text-align: center;">
+            <div aria-hidden="true" style="color: #d97706; font-size: 20px; margin-bottom: 10px;">★★★★★</div>
+            <p style="margin: 0 auto; max-width: 680px; font-size: 17px; line-height: 1.7; font-style: italic; color: #1f2937;">
+              "बारी समाज विकास ट्रस्टच्या मेळाव्यामुळे आम्हाला एकाच छताखाली अनेक सुयोग्य स्थळांची माहिती मिळाली. समितीचे नियोजन अत्यंत कौतुकास्पद आहे."
+            </p>
+            <div style="margin-top: 14px; font-weight: 700; color: #7f1d1d;">— श्री. राजेश व सौ. सुनिता बारी</div>
+            <div style="font-size: 13px; color: #6b7280;">भोसरी, पिंपरी-चिंचवड</div>
+          </div>
 
-        <!-- Slide 1 -->
-        <div class="w-full flex-shrink-0 p-8 sm:p-10 text-center">
-          <div class="text-amber-500 text-2xl mb-3">★★★★★</div>
-          <p class="text-gray-800 text-base sm:text-lg italic leading-relaxed max-w-2xl mx-auto">
-            "बारी समाज विकास ट्रस्टच्या मेळाव्यामुळे आम्हाला एकाच छताखाली अनेक सुयोग्य स्थळांची माहिती मिळाली. समितीचे नियोजन आणि आदरातिथ्य अत्यंत कौतुकास्पद आहे."
-          </p>
-          <p class="mt-4 font-bold text-maroon text-base">— श्री. राजेश व सौ. सुनिता बारी</p>
-          <p class="text-xs sm:text-sm text-gray-500">भोसरी, पिंपरी-चिंचवड</p>
+          <div class="bs-slide" aria-hidden="true" style="flex: 0 0 100%; box-sizing: border-box; padding: 36px clamp(48px, 8vw, 56px); text-align: center;">
+            <div aria-hidden="true" style="color: #d97706; font-size: 20px; margin-bottom: 10px;">★★★★★</div>
+            <p style="margin: 0 auto; max-width: 680px; font-size: 17px; line-height: 1.7; font-style: italic; color: #1f2937;">
+              "मेळाव्याची स्मरणिका अतिशय माहितीपूर्ण आणि दर्जेदार असते. पालकांसाठी राहण्याची व भोजनाची उत्तम व्यवस्था केली जाते."
+            </p>
+            <div style="margin-top: 14px; font-weight: 700; color: #7f1d1d;">— श्री. संतोषराव अस्वार</div>
+            <div style="font-size: 13px; color: #6b7280;">चिंचवड, पुणे</div>
+          </div>
+
+          <div class="bs-slide" aria-hidden="true" style="flex: 0 0 100%; box-sizing: border-box; padding: 36px clamp(48px, 8vw, 56px); text-align: center;">
+            <div aria-hidden="true" style="color: #d97706; font-size: 20px; margin-bottom: 10px;">★★★★★</div>
+            <p style="margin: 0 auto; max-width: 680px; font-size: 17px; line-height: 1.7; font-style: italic; color: #1f2937;">
+              "मागील वर्षीच्या परिचय मेळाव्यातूनच आमच्या मुलाचे लग्न जुळले. संपूर्ण समाजाला एकत्र आणणारे हे स्तुत्य कार्य आहे."
+            </p>
+            <div style="margin-top: 14px; font-weight: 700; color: #7f1d1d;">— सौ. कविताताई ढगे</div>
+            <div style="font-size: 13px; color: #6b7280;">पिंपरी, पुणे</div>
+          </div>
         </div>
 
-        <!-- Slide 2 -->
-        <div class="w-full flex-shrink-0 p-8 sm:p-10 text-center">
-          <div class="text-amber-500 text-2xl mb-3">★★★★★</div>
-          <p class="text-gray-800 text-base sm:text-lg italic leading-relaxed max-w-2xl mx-auto">
-            "मेळाव्याची स्मरणिका अतिशय माहितीपूर्ण आणि दर्जेदार असते. परगावाहून येणाऱ्या पालकांसाठी राहण्याची व भोजनाची उत्तम व्यवस्था केली जाते."
-          </p>
-          <p class="mt-4 font-bold text-maroon text-base">— श्री. संतोषराव अस्वार</p>
-          <p class="text-xs sm:text-sm text-gray-500">चिंचवड, पुणे</p>
-        </div>
-
-        <!-- Slide 3 -->
-        <div class="w-full flex-shrink-0 p-8 sm:p-10 text-center">
-          <div class="text-amber-500 text-2xl mb-3">★★★★★</div>
-          <p class="text-gray-800 text-base sm:text-lg italic leading-relaxed max-w-2xl mx-auto">
-            "मागील वर्षीच्या परिचय मेळाव्यातूनच आमच्या मुलाचे लग्न जुळले. संपूर्ण समाजाला एकत्र आणणारे हे एक अतिशय स्तुत्य कार्य आहे."
-          </p>
-          <p class="mt-4 font-bold text-maroon text-base">— सौ. कविताताई ढगे</p>
-          <p class="text-xs sm:text-sm text-gray-500">पिंपरी, पुणे</p>
-        </div>
-
+        <button type="button" id="bsPrev" aria-label="मागील अभिप्राय"
+          style="position: absolute; left: 12px; top: 50%; transform: translateY(-50%); width: 36px; height: 36px; border-radius: 999px; border: 1px solid #f59e0b; background: #fef3c7; color: #7f1d1d; font-weight: 700; cursor: pointer;">
+          ‹
+        </button>
+        <button type="button" id="bsNext" aria-label="पुढील अभिप्राय"
+          style="position: absolute; right: 12px; top: 50%; transform: translateY(-50%); width: 36px; height: 36px; border-radius: 999px; border: 1px solid #f59e0b; background: #fef3c7; color: #7f1d1d; font-weight: 700; cursor: pointer;">
+          ›
+        </button>
       </div>
 
-      <!-- Previous / Next Buttons -->
-      <button type="button" onclick="moveSlide(-1)" aria-label="मागील अभिप्राय"
-        class="absolute left-3 top-1/2 -translate-y-1/2 bg-amber-100 hover:bg-amber-200 text-maroon font-bold w-9 h-9 rounded-full shadow flex items-center justify-center">
-        ❮
-      </button>
-      <button type="button" onclick="moveSlide(1)" aria-label="पुढील अभिप्राय"
-        class="absolute right-3 top-1/2 -translate-y-1/2 bg-amber-100 hover:bg-amber-200 text-maroon font-bold w-9 h-9 rounded-full shadow flex items-center justify-center">
-        ❯
-      </button>
-
-      <!-- Indicator Dots -->
-      <div class="flex justify-center gap-2 pb-5">
-        <button type="button" onclick="goToSlide(0)" class="testimonial-dot w-3 h-3 rounded-full bg-maroon transition"></button>
-        <button type="button" onclick="goToSlide(1)" class="testimonial-dot w-3 h-3 rounded-full bg-amber-300 transition"></button>
-        <button type="button" onclick="goToSlide(2)" class="testimonial-dot w-3 h-3 rounded-full bg-amber-300 transition"></button>
+      <div id="bsDots" style="display: flex; justify-content: center; gap: 2px;">
+        <button type="button" aria-label="पहिला अभिप्राय" aria-current="true" style="width: 24px; height: 24px; padding: 7px; border-radius: 999px; border: 0; background-color: #7f1d1d; background-clip: content-box; cursor: pointer;"></button>
+        <button type="button" aria-label="दुसरा अभिप्राय" style="width: 24px; height: 24px; padding: 7px; border-radius: 999px; border: 0; background-color: #fcd34d; background-clip: content-box; cursor: pointer;"></button>
+        <button type="button" aria-label="तिसरा अभिप्राय" style="width: 24px; height: 24px; padding: 7px; border-radius: 999px; border: 0; background-color: #fcd34d; background-clip: content-box; cursor: pointer;"></button>
+      </div>
+      <div style="text-align: center; padding: 2px 16px 12px;">
+        <button type="button" id="bsAutoplay" style="min-height: 24px; padding: 0 6px; border: 0; background: transparent; color: #7f1d1d; font-size: 13px; text-decoration: underline; cursor: pointer;">
+          आपोआप बदलणे सुरू करा
+        </button>
       </div>
     </div>
   </section>
+
+  <script>
+    (() => {
+      const track = document.getElementById('bsSlides');
+      const slides = Array.from(track.children);
+      const dots = Array.from(document.querySelectorAll('#bsDots button'));
+      const autoplay = document.getElementById('bsAutoplay');
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      let current = 0;
+      let timer = null;
+
+      function showSlide(index) {
+        current = (index + slides.length) % slides.length;
+        track.style.transform = `translateX(${-current * 100}%)`;
+
+        slides.forEach((slide, position) => {
+          slide.setAttribute('aria-hidden', String(position !== current));
+        });
+        dots.forEach((dot, position) => {
+          const active = position === current;
+          dot.style.backgroundColor = active ? '#7f1d1d' : '#fcd34d';
+          dot.setAttribute('aria-current', String(active));
+        });
+      }
+
+      function setPlaying(playing) {
+        window.clearInterval(timer);
+        timer = playing ? window.setInterval(() => showSlide(current + 1), 5000) : null;
+        autoplay.textContent = playing ? 'आपोआप बदलणे थांबवा' : 'आपोआप बदलणे सुरू करा';
+      }
+
+      function selectSlide(index) {
+        setPlaying(false);
+        showSlide(index);
+      }
+
+      document.getElementById('bsPrev').addEventListener('click', () => selectSlide(current - 1));
+      document.getElementById('bsNext').addEventListener('click', () => selectSlide(current + 1));
+      dots.forEach((dot, index) => dot.addEventListener('click', () => selectSlide(index)));
+      autoplay.addEventListener('click', () => setPlaying(timer === null));
+
+      if (reducedMotion) track.style.transition = 'none';
+      showSlide(0);
+      setPlaying(!reducedMotion);
+    })();
+  </script>
+
   <!-- Payment & Bank Details -->
   <section id="payment" class="py-12 px-4 max-w-5xl mx-auto">
     <div class="bg-white rounded-2xl shadow-lg border border-amber-200 overflow-hidden">
