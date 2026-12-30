@@ -1,0 +1,91 @@
+<!-- Testimonials Slider (Self-Contained) -->
+<section id="testimonials" style="max-width: 960px; margin: 40px auto; padding: 0 16px;">
+  <div style="text-align: center; margin-bottom: 18px;">
+    <h2 style="margin: 0; font-size: 26px; font-weight: 800; color: #7f1d1d;">
+      समाजबांधवांचे अभिप्राय व अनुभव
+    </h2>
+    <p style="margin: 6px 0 0; font-size: 14px; color: #4b5563;">
+      मागील परिचय मेळाव्यांबद्दल कुटुंबांचे आणि मान्यवरांचे मत
+    </p>
+  </div>
+
+  <div style="position: relative; background: #ffffff; border: 2px solid #f59e0b; border-radius: 16px; overflow: hidden; box-shadow: 0 8px 24px rgba(0,0,0,0.08);">
+    <div id="bsSlides" style="display: flex; transition: transform 0.45s ease; width: 100%;">
+      <div class="bs-slide" style="min-width: 100%; box-sizing: border-box; padding: 36px 56px; text-align: center;">
+        <div style="color: #d97706; font-size: 20px; margin-bottom: 10px;">★★★★★</div>
+        <p style="margin: 0 auto; max-width: 680px; font-size: 17px; line-height: 1.7; font-style: italic; color: #1f2937;">
+          "बारी समाज विकास ट्रस्टच्या मेळाव्यामुळे आम्हाला एकाच छताखाली अनेक सुयोग्य स्थळांची माहिती मिळाली. समितीचे नियोजन अत्यंत कौतुकास्पद आहे."
+        </p>
+        <div style="margin-top: 14px; font-weight: 700; color: #7f1d1d;">— श्री. राजेश व सौ. सुनिता बारी</div>
+        <div style="font-size: 13px; color: #6b7280;">भोसरी, पिंपरी-चिंचवड</div>
+      </div>
+
+      <div class="bs-slide" style="min-width: 100%; box-sizing: border-box; padding: 36px 56px; text-align: center;">
+        <div style="color: #d97706; font-size: 20px; margin-bottom: 10px;">★★★★★</div>
+        <p style="margin: 0 auto; max-width: 680px; font-size: 17px; line-height: 1.7; font-style: italic; color: #1f2937;">
+          "मेळाव्याची स्मरणिका अतिशय माहितीपूर्ण आणि दर्जेदार असते. पालकांसाठी राहण्याची व भोजनाची उत्तम व्यवस्था केली जाते."
+        </p>
+        <div style="margin-top: 14px; font-weight: 700; color: #7f1d1d;">— श्री. संतोषराव अस्वार</div>
+        <div style="font-size: 13px; color: #6b7280;">चिंचवड, पुणे</div>
+      </div>
+
+      <div class="bs-slide" style="min-width: 100%; box-sizing: border-box; padding: 36px 56px; text-align: center;">
+        <div style="color: #d97706; font-size: 20px; margin-bottom: 10px;">★★★★★</div>
+        <p style="margin: 0 auto; max-width: 680px; font-size: 17px; line-height: 1.7; font-style: italic; color: #1f2937;">
+          "मागील वर्षीच्या परिचय मेळाव्यातूनच आमच्या मुलाचे लग्न जुळले. संपूर्ण समाजाला एकत्र आणणारे हे स्तुत्य कार्य आहे."
+        </p>
+        <div style="margin-top: 14px; font-weight: 700; color: #7f1d1d;">— सौ. कविताताई ढगे</div>
+        <div style="font-size: 13px; color: #6b7280;">पिंपरी, पुणे</div>
+      </div>
+    </div>
+
+    <button type="button" id="bsPrev" aria-label="मागील"
+      style="position: absolute; left: 12px; top: 50%; transform: translateY(-50%); width: 36px; height: 36px; border-radius: 999px; border: 1px solid #f59e0b; background: #fef3c7; color: #7f1d1d; font-weight: 700; cursor: pointer;">
+      ‹
+    </button>
+    <button type="button" id="bsNext" aria-label="पुढील"
+      style="position: absolute; right: 12px; top: 50%; transform: translateY(-50%); width: 36px; height: 36px; border-radius: 999px; border: 1px solid #f59e0b; background: #fef3c7; color: #7f1d1d; font-weight: 700; cursor: pointer;">
+      ›
+    </button>
+
+    <div id="bsDots" style="display: flex; justify-content: center; gap: 8px; padding-bottom: 16px;">
+      <button type="button" data-idx="0" style="width: 10px; height: 10px; border-radius: 999px; border: 0; background: #7f1d1d; cursor: pointer;"></button>
+      <button type="button" data-idx="1" style="width: 10px; height: 10px; border-radius: 999px; border: 0; background: #fcd34d; cursor: pointer;"></button>
+      <button type="button" data-idx="2" style="width: 10px; height: 10px; border-radius: 999px; border: 0; background: #fcd34d; cursor: pointer;"></button>
+    </div>
+  </div>
+</section>
+
+<script>
+  (function () {
+    const track = document.getElementById('bsSlides');
+    const dots = Array.from(document.querySelectorAll('#bsDots button'));
+    const prev = document.getElementById('bsPrev');
+    const next = document.getElementById('bsNext');
+    if (!track || !dots.length) return;
+
+    let idx = 0;
+    const total = dots.length;
+
+    function render() {
+      track.style.transform = 'translateX(-' + (idx * 100) + '%)';
+      dots.forEach((d, i) => {
+        d.style.background = i === idx ? '#7f1d1d' : '#fcd34d';
+      });
+    }
+
+    function go(step) {
+      idx = (idx + step + total) % total;
+      render();
+    }
+
+    prev && prev.addEventListener('click', () => go(-1));
+    next && next.addEventListener('click', () => go(1));
+    dots.forEach((d) => d.addEventListener('click', () => {
+      idx = Number(d.dataset.idx) || 0;
+      render();
+    }));
+
+    setInterval(() => go(1), 5000);
+  })();
+</script>
