@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>बारी समाज विकास ट्रस्ट, पिंपरी-चिंचवड | युवक-युवती परिचय मेळावा २०२७</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Noto Sans Devanagari', 'Poppins', sans-serif; background-color: #fffaf0; color: #2b1810; }
+    .bg-maroon { background-color: #6b1111; }
+    .text-maroon { color: #6b1111; }
+    .bg-teal-portal { background-color: #2aa198; }
+    .text-teal-portal { color: #2aa198; }
+    @media print {
+      .no-print { display: none !important; }
+      body { background: white !important; }
+      .print-card { border: 2px solid #000 !important; box-shadow: none !important; }
+    }
+  </style>
+</head>
+<body class="scroll-smooth">
+
+  <!-- Top Sacred Bar -->
+  <div class="bg-maroon text-amber-200 text-center py-2 px-4 text-xs sm:text-sm font-medium no-print">
+    ॥ श्री नागवेली माता प्रसन्न ॥ • राष्ट्रसंत शिरोमणी श्री रुपलाल महाराज सामाजिक सेवा समिती, पिंपरी-चिंचवड, पुणे
+  </div>
+
+  <!-- Header & Navigation (Desktop + Mobile Drawer like barisamaj.com) -->
+  <header class="bg-white shadow-md sticky top-0 z-50 border-b-4 border-amber-500 no-print">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between gap-4">
+      <div>
+        <h1 class="text-lg sm:text-2xl font-extrabold text-maroon leading-tight">
+          बारी समाज विकास ट्रस्ट, पिंपरी-चिंचवड
+        </h1>
+        <p class="text-xs text-gray-600 font-medium">
+          नोंदणी क्र. : 1057/F 56166/ PN • भोसरी, पुणे ४११ ०३९
+        </p>
+      </div>
+
+      <nav class="hidden lg:flex flex-wrap gap-4 text-sm font-semibold text-gray-800">
+        <a href="#about-samaj" class="hover:text-orange-700">इतिहास व परिचय</a>
+        <a href="#vadhu-var-hub" class="hover:text-orange-700">वधू-वर</a>
+        <a href="#testimonials" class="hover:text-orange-700">मनोगत</a>
+        <a href="#registration" class="hover:text-orange-700">नोंदणी फॉर्म</a>
+        <a href="#ads" class="hover:text-orange-700">जाहिरात</a>
+        <a href="#contacts" class="hover:text-orange-700">संपर्क</a>
+      </nav>
+
+      <button id="menuOpenBtn" type="button" aria-label="Menu" class="lg:hidden p-2 rounded-lg border border-gray-300 text-gray-800">
+        ☰
+      </button>
+    </div>
+
+    <!-- Mobile Drawer Menu -->
+    <div id="mobileDrawer" class="hidden lg:hidden fixed inset-0 z-50 bg-black/50">
+      <div class="ml-auto w-80 max-w-full h-full bg-white p-5 overflow-y-auto shadow-2xl space-y-2">
+        <div class="flex items-center justify-between border-b pb-3 mb-2">
+          <span class="font-bold text-maroon">मेनू (Bari Samaj PCMC)</span>
+          <button id="menuCloseBtn" type="button" class="text-xl font-bold px-2">✕</button>
+        </div>
+
+        <a href="#melava" class="block py-2 font-semibold text-teal-portal mobile-link">Home</a>
+
+        <details open class="border-b pb-2">
+          <summary class="py-2 font-semibold text-teal-portal cursor-pointer">Bari Samaj</summary>
+          <div class="pl-3 space-y-1.5 text-sm text-gray-700">
+            <a href="#about-samaj" class="block py-1 mobile-link">History</a>
+            <a href="#contacts" class="block py-1 mobile-link">Working Committee</a>
+            <a href="#directory" class="block py-1 mobile-link">Member List</a>
+            <a href="#payment" class="block py-1 mobile-link">Trust & Donators</a>
+            <a href="#gallery" class="block py-1 mobile-link">Gallery</a>
+          </div>
+        </details>
+
+        <a href="#contacts" class="block py-2 font-semibold text-gray-800 mobile-link">Committee</a>
+
+        <details class="border-b pb-2">
+          <summary class="py-2 font-semibold text-gray-800 cursor-pointer">Vadhu-Var</summary>
+          <div class="pl-3 space-y-1.5 text-sm text-gray-700">
+            <a href="#registration" class="block py-1 mobile-link">Registration Form</a>
+            <a href="#vadhu-var-hub" class="block py-1 mobile-link">Var-Vadhu List</a>
+            <a href="#acknowledgements" class="block py-1 mobile-link">जाहीर आभार</a>
+          </div>
+        </details>
+
+        <details class="border-b pb-2">
+          <summary class="py-2 font-semibold text-gray-800 cursor-pointer">Book 27</summary>
+          <div class="pl-3 space-y-1.5 text-sm text-gray-700">
+            <a href="#ads" class="block py-1 mobile-link">जाहिरात दरपत्रक</a>
+            <a href="#payment" class="block py-1 mobile-link">Bank & QR Details</a>
+          </div>
+        </details>
+
+        <a href="#contacts" class="block py-2 font-semibold text-gray-800 mobile-link">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="melava" class="bg-gradient-to-br from-orange-50 via-amber-50 to-red-50 py-12 px-4 border-b border-amber-200">
+    <div class="max-w-5xl mx-auto text-center">
+      <p class="text-maroon font-bold text-sm sm:text-base mb-2">॥ श्री नागवेली माता प्रसन्न ॥</p>
+      <span class="inline-block bg-maroon text-amber-300 px-4 py-1 rounded-full text-xs sm:text-sm font-semibold mb-4">
+        अखिल भारतीय बारी, तांबोळी, चौरसिया, रावत, कुमरावत, गोलाईत बारी, वर्मा, बरई
+      </span>
+      <h2 class="text-3xl sm:text-5xl font-extrabold text-maroon mb-4 leading-snug">
+        युवक-युवती परिचय मेळावा २०२७
+      </h2>
+      <p class="text-gray-700 max-w-3xl mx-auto text-sm sm:text-base mb-8">
+        <strong>कार्यालयाचा पत्ता :</strong> गंगा बिल्डींग, सर्व्हे नं. २२४/३/१, सत्यनारायण हौसींग सोसायटी, सिध्देश्वर स्कुल जवळ, भोसरी, पुणे ४११ ०३९.
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5 text-left max-w-5xl mx-auto">
+        <div class="bg-white rounded-xl p-5 shadow-md border-t-4 border-orange-600">
+          <h3 class="text-sm font-bold text-orange-700 uppercase mb-1">मेळावा तारीख व वेळ</h3>
+          <p class="text-lg font-extrabold text-gray-900">रविवार दि. २१ फेब्रुवारी २०२७</p>
+          <p class="text-gray-700 font-medium">सकाळी १० ते सायं. ५ वा.</p>
+        </div>
+        <div class="bg-white rounded-xl p-5 shadow-md border-t-4 border-maroon">
+          <h3 class="text-sm font-bold text-maroon uppercase mb-1">कार्यक्रमाचे स्थळ</h3>
+          <p class="text-lg font-extrabold text-gray-900">कै. अंकुशराव लांडगे नाट्यगृह</p>
+          <p class="text-gray-700 font-medium">पुणे-नाशिक रोड, भोसरी गांव ४११ ०३९ (महाराष्ट्र)</p>
+        </div>
+        <div class="bg-white rounded-xl p-5 shadow-md border-t-4 border-amber-500">
+          <h3 class="text-sm font-bold text-amber-700 uppercase mb-1">नोंदणी फी व अंतिम तारीख</h3>
+          <p class="text-2xl font-extrabold text-maroon">₹ ५०० /- फक्त</p>
+          <p class="text-gray-700 text-sm font-semibold">अर्ज स्वीकारण्याची शेवटची तारीख: <span class="text-red-700">१०/०२/२०२७</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Samaj + Portal Login/Account + Vadhu-Var Hub (from Screenshot 1) -->
+  <section id="about-samaj" class="py-12 px-4 max-w-4xl mx-auto space-y-10">
+    <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-md border border-amber-200 space-y-4">
+      <h2 class="text-2xl font-extrabold text-maroon">समाज परिचय व इतिहास</h2>
+      <p class="italic text-gray-700 leading-relaxed">
+        Our Bari Samaj belongs to a hardworking agrarian heritage, traditionally rooted in farming and betel leaf (Pan) cultivation alongside other crops.
+      </p>
+      <p class="text-gray-700 leading-relaxed">
+        With changing times, education, and community unity, members of our samaj in Pimpri-Chinchwad and across India have excelled in engineering, medicine, business, public service, and social welfare.
+      </p>
+
+      <div class="flex flex-wrap gap-3 pt-2 no-print">
+        <button onclick="openPortalModal('login')" type="button" class="bg-teal-portal hover:opacity-95 text-white font-semibold px-6 py-2.5 rounded-md shadow">
+          Login
+        </button>
+        <button onclick="openPortalModal('register')" type="button" class="bg-teal-portal hover:opacity-95 text-white font-semibold px-6 py-2.5 rounded-md shadow">
+          Creating an Account
+        </button>
+      </div>
+    </div>
+
+    <div id="vadhu-var-hub" class="bg-white rounded-2xl p-6 sm:p-8 shadow-md border border-amber-200 text-center space-y-4">
+      <div class="w-24 h-24 mx-auto rounded-full border-2 border-red-600 flex items-center justify-center text-red-700 font-extrabold text-sm">
+        VADHU-VAR
+      </div>
+      <h3 class="text-2xl font-bold text-gray-900">Vadhu-Var</h3>
+      <div class="w-14 h-1 bg-teal-portal mx-auto"></div>
+      <div class="flex flex-wrap justify-center gap-3 pt-2 no-print">
+        <a href="#registration" class="bg-teal-portal hover:opacity-95 text-white font-semibold px-5 py-2.5 rounded-md">
+          Var-Vadhu List / नोंदणी
+        </a>
+        <a href="#acknowledgements" class="bg-teal-portal hover:opacity-95 text-white font-semibold px-5 py-2.5 rounded-md">
+          जाहीर आभार
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section (from Screenshot 2) -->
+  <section id="testimonials" class="py-12 px-4 bg-amber-50/70 border-y border-amber-200">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-3xl font-bold text-gray-800 text-center">Testimonials / मनोगत</h2>
+      <div class="w-16 h-1 bg-teal-portal mx-auto mt-2 mb-8"></div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <blockquote class="bg-white rounded-xl p-6 shadow border border-amber-200 text-gray-800 leading-relaxed text-sm sm:text-base">
+          <span class="text-3xl text-teal-portal font-serif block leading-none mb-2">“</span>
+          प्रिय समाजबांधवांनो, सर्वांना सस्नेह नमस्कार! समाजाची एकजूट, शिक्षण आणि युवक-युवती परिचय मेळाव्यांच्या माध्यमातून पिंपरी-चिंचवड व संपूर्ण महाराष्ट्रातील बारी समाज अधिक सक्षम होत आहे. कार्यकारिणी व सर्व देणगीदारांचे मनःपूर्वक आभार.
+        </blockquote>
+
+        <blockquote class="bg-white rounded-xl p-6 shadow border border-amber-200 text-gray-800 leading-relaxed text-sm sm:text-base">
+          <span class="text-3xl text-teal-portal font-serif block leading-none mb-2">“</span>
+          स्मरणिका, रोजगार मार्गदर्शन आणि सामाजिक उपक्रमांमुळे नवीन पिढीला योग्य दिशा मिळत आहे. आपला समाज एकसंध, समर्थ, सुशिक्षित आणि प्रगतिशील राहो हीच सदिच्छा.
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- Payment & Bank Details -->
+  <section id="payment" class="py-12 px-4 max-w-5xl mx-auto">
+    <div class="bg-white rounded-2xl shadow-lg border border-amber-200 overflow-hidden">
+      <div class="bg-maroon text-white px-6 py-4">
+        <h2 class="text-xl sm:text-2xl font-bold">बँक खाते तपशील व नोंदणी शुल्क</h2>
+      </div>
+      <div class="p-6 grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
+        <div class="space-y-3 text-gray-800">
+          <p class="text-sm sm:text-base">नोंदणी फी प्रत्येक फार्मसाठी <strong>₹ ५००/- फक्त</strong> असून आपण खालील खात्यावर, मनी ट्रान्सफर किंवा QR Code द्वारे पाठवू शकता.</p>
+          <div class="bg-amber-50 border border-amber-300 rounded-xl p-4 space-y-1.5 text-sm sm:text-base">
+            <p><span class="font-bold text-maroon">खात्याचे नाव:</span> Bari Samaj Vikas Trust Pimpri-Chinchwad Pune</p>
+            <p><span class="font-bold text-maroon">बँक:</span> Saraswat Co. Opp. Bank Ltd. (Bhosari)</p>
+            <p><span class="font-bold text-maroon">खाते क्र.:</span> <span class="font-mono font-bold text-lg">440409100000867</span></p>
+            <p><span class="font-bold text-maroon">IFSC Code:</span> <span class="font-mono font-bold text-lg">SRCB 0000440</span></p>
+          </div>
+        </div>
+        <div class="flex flex-col items-center justify-center bg-gray-50 border-2 border-dashed border-gray-300 rounded-xl p-5 text-center">
+          <div class="w-44 h-44 bg-white border border-gray-300 rounded-lg flex items-center justify-center mb-3 p-2">
+            <img src="qr-code.png" alt="ऑनलाईन पेमेंट QR कोड" class="max-w-full max-h-full object-contain" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+            <div style="display:none;" class="text-xs text-gray-500">
+              <p class="font-bold text-gray-700 mb-1">QR कोड येथे जोडा</p>
+              <p>रेपोमध्ये <code>qr-code.png</code> अपलोड करा.</p>
+            </div>
+          </div>
+          <p class="text-sm font-bold text-maroon">ऑनलाईन पेमेंटसाठी कोड वापरा</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Registration Form -->
+  <section id="registration" class="py-12 px-4 bg-amber-50/60 border-y border-amber-200">
+    <div class="max-w-4xl mx-auto bg-white rounded-2xl shadow-lg border border-amber-300 p-6 sm:p-8 print-card">
+      <div class="text-center border-b-2 border-maroon pb-4 mb-6">
+        <h2 class="text-2xl font-extrabold text-maroon">उमेदवार नोंदणी अर्ज (युवक / युवती)</h2>
+        <p class="text-sm text-gray-600 mt-1">ई-मेल: <strong>barisamajmelavapune2027@gmail.com</strong> • अंतिम तारीख: <strong>१० फेब्रुवारी २०२७</strong></p>
+      </div>
+      <form id="melavaForm" class="space-y-4 text-sm sm:text-base">
+        <div>
+          <label class="block font-bold text-gray-800 mb-1">१) उमेदवाराचे संपूर्ण नांव (युवक/युवती) *</label>
+          <input type="text" required name="fullName" class="w-full border border-gray-300 rounded-lg px-3 py-2" />
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-4 gap-4">
+          <div><label class="block font-bold mb-1">२) जन्मतारीख *</label><input type="date" required name="dob" class="w-full border rounded-lg px-3 py-2" /></div>
+          <div><label class="block font-bold mb-1">जन्मवेळ</label><input type="text" name="tob" class="w-full border rounded-lg px-3 py-2" /></div>
+          <div><label class="block font-bold mb-1">जन्मस्थळ</label><input type="text" name="pob" class="w-full border rounded-lg px-3 py-2" /></div>
+          <div><label class="block font-bold mb-1">मामकुळ</label><input type="text" name="mamkul" class="w-full border rounded-lg px-3 py-2" /></div>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div><label class="block font-bold mb-1">३) शिक्षण *</label><input type="text" required name="education" class="w-full border rounded-lg px-3 py-2" /></div>
+          <div><label class="block font-bold mb-1">रक्त गट</label><input type="text" name="bloodGroup" class="w-full border rounded-lg px-3 py-2" /></div>
+          <div><label class="block font-bold mb-1">उंची</label><input type="text" name="height" class="w-full border rounded-lg px-3 py-2" /></div>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div><label class="block font-bold mb-1">४) व्यवसाय/नोकरी</label><input type="text" name="occupation" class="w-full border rounded-lg px-3 py-2" /></div>
+          <div><label class="block font-bold mb-1">५) वार्षिक उत्पन्न</label><input type="text" name="income" class="w-full border rounded-lg px-3 py-2" /></div>
+        </div>
+        <div><label class="block font-bold mb-1">६) अपेक्षा</label><textarea name="expectations" rows="2" class="w-full border rounded-lg px-3 py-2"></textarea></div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div><label class="block font-bold mb-1">७) पालकाचे पुर्ण नाव *</label><input type="text" required name="parentName" class="w-full border rounded-lg px-3 py-2" /></div>
+          <div><label class="block font-bold mb-1">९) मोबाईल / ई-मेल *</label><input type="text" required name="mobile" class="w-full border rounded-lg px-3 py-2" /></div>
+        </div>
+        <div><label class="block font-bold mb-1">८) पालकाचा पुर्ण पत्ता *</label><textarea required name="address" rows="2" class="w-full border rounded-lg px-3 py-2"></textarea></div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div><label class="block font-bold mb-1">१०) परिचित व्यक्ती १</label><input type="text" name="ref1" class="w-full border rounded-lg px-3 py-2" /></div>
+          <div><label class="block font-bold mb-1">परिचित व्यक्ती २</label><input type="text" name="ref2" class="w-full border rounded-lg px-3 py-2" /></div>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block font-bold mb-1">११) पुनर्विवाह आहे/नाही</label>
+            <select name="remarriage" class="w-full border rounded-lg px-3 py-2 bg-white">
+              <option value="नाही">नाही</option>
+              <option value="आहे">आहे</option>
+            </select>
+          </div>
+          <div><label class="block font-bold text-maroon mb-1">UTR / UPI / NEFT नंबर *</label><input type="text" required name="utr" class="w-full border-2 border-maroon rounded-lg px-3 py-2" /></div>
+        </div>
+        <div class="flex flex-wrap gap-3 pt-2 no-print">
+          <button type="submit" class="bg-maroon hover:bg-red-900 text-white font-bold px-6 py-3 rounded-lg shadow">ई-मेल तयार करा</button>
+          <button type="button" onclick="window.print()" class="bg-amber-500 hover:bg-amber-600 text-gray-900 font-bold px-6 py-3 rounded-lg shadow">फॉर्म प्रिंट करा</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Directory & Gallery Preview -->
+  <section id="directory" class="py-12 px-4 max-w-6xl mx-auto space-y-10">
+    <div>
+      <h2 class="text-2xl font-extrabold text-maroon text-center mb-4">Member List / प्रमुख कार्यकारिणी</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-sm">
+        <div class="bg-white p-4 rounded-xl border border-amber-200 shadow-sm">
+          <p class="font-bold text-maroon">श्री. ओंकार काटोले (बारी)</p>
+          <p class="text-gray-700">भोसरी, पुणे • Mob. 9850940838</p>
+        </div>
+        <div class="bg-white p-4 rounded-xl border border-amber-200 shadow-sm">
+          <p class="font-bold text-maroon">श्री. दिनेश रौंदळे</p>
+          <p class="text-gray-700">पिंपरी-चिंचवड • Mob. 9172554565</p>
+        </div>
+        <div class="bg-white p-4 rounded-xl border border-amber-200 shadow-sm">
+          <p class="font-bold text-maroon">श्री. राजेश काळपांडे</p>
+          <p class="text-gray-700">पिंपरी-चिंचवड • Mob. 9552537252</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="gallery">
+      <h2 class="text-2xl font-extrabold text-maroon text-center mb-4">Gallery / कार्यक्रम व स्मरणिका</h2>
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 text-center text-xs text-gray-600">
+        <div class="bg-amber-50 border border-amber-200 rounded-xl p-6">नागवेली माता पूजन</div>
+        <div class="bg-amber-50 border border-amber-200 rounded-xl p-6">रुपलाल महाराज स्मृती</div>
+        <div class="bg-amber-50 border border-amber-200 rounded-xl p-6">परिचय मेळावा २०२७</div>
+        <div class="bg-amber-50 border border-amber-200 rounded-xl p-6">स्मरणिका प्रकाशन</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Souvenir Advertisement Rate Card -->
+  <section id="ads" class="py-12 px-4 max-w-5xl mx-auto">
+    <h2 class="text-2xl sm:text-3xl font-extrabold text-maroon text-center mb-6">स्मरणिका जाहिरातीचे दर पत्रक</h2>
+    <div class="overflow-x-auto bg-white rounded-xl shadow-md border border-amber-300">
+      <table class="w-full text-sm sm:text-base text-center border-collapse">
+        <thead class="bg-maroon text-amber-200">
+          <tr>
+            <th class="p-3 border border-amber-200">कव्हर पेज समोरील बाजू</th>
+            <th class="p-3 border border-amber-200">कव्हर पेज मागील बाजू</th>
+            <th class="p-3 border border-amber-200">आतील पान</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-amber-200">
+          <tr>
+            <td class="p-3 border">कव्हर पेज आतील रंगीत पान<br><strong class="text-maroon">१५००० /- रुपये</strong></td>
+            <td class="p-3 border">मागील रंगीत कव्हर पेज<br><strong class="te
